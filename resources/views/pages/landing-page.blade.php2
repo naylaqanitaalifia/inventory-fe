@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | Educare Report</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            25: '#fffaf5', 50: '#fff7ed', 100: '#ffedd5', 200: '#fed7aa',
+                            300: '#fdba74', 400: '#fb923c', 500: '#f97316', 600: '#ea580c',
+                            700: '#c2410c', 800: '#9a3412', 900: '#7c2d12', 950: '#431407',
+                        }
+                    },
+                    fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
+                    borderRadius: { '4xl': '2rem' }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #fffaf5; } /* Menggunakan --color-brand-25 */
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="antialiased text-brand-950">
+
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-brand-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center gap-3">
+                    <div class="bg-brand-500 p-2.5 rounded-2xl shadow-lg shadow-brand-500/30">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
+                        </svg>
+                    </div>
+                    <span class="text-2xl font-extrabold tracking-tight text-brand-900">Educare<span class="text-brand-500">.</span></span>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-1">
+                    <a href="#" class="px-4 py-2 bg-brand-50 text-brand-600 rounded-xl font-bold transition">Beranda</a>
+                    <a href="#" class="px-4 py-2 text-gray-500 hover:text-brand-600 font-semibold transition">Laporan Saya</a>
+                    <a href="#" class="px-4 py-2 text-gray-500 hover:text-brand-600 font-semibold transition">Panduan</a>
+                </div>
+
+                <div class="flex items-center gap-5">
+                    <button class="relative p-2 text-gray-400 hover:bg-brand-50 hover:text-brand-500 rounded-xl transition">
+                        <span class="absolute top-2 right-2 w-2 h-2 bg-red-500 rounded-full border-2 border-white"></span>
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v1m6 0H9" /></svg>
+                    </button>
+                    <div class="flex items-center gap-3 pl-4 border-l border-brand-100">
+                        <div class="text-right hidden sm:block leading-tight">
+                            <p class="text-sm font-extrabold text-brand-900">Afgan Alzena</p>
+                            <p class="text-[11px] font-bold text-brand-400 uppercase tracking-wider">XI PPLG 1</p>
+                        </div>
+                        <img src="https://ui-avatars.com/api/?name=Afgan+Alzena&background=f97316&color=fff" class="w-11 h-11 rounded-2xl border-2 border-brand-100 object-cover" alt="Avatar">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        
+        <div class="relative bg-gradient-to-br from-brand-500 to-brand-700 rounded-4xl p-8 md:p-14 overflow-hidden shadow-2xl shadow-brand-500/20 mb-12 text-white">
+            <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-white/10 rounded-full blur-3xl"></div>
+            
+            <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-10">
+                <div class="max-w-xl">
+                    <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight leading-[1.1]">
+                        Halo, Afgan Alzena! <span class="inline-block animate-bounce">👋</span>
+                    </h1>
+                    <p class="mt-5 text-brand-50 text-lg md:text-xl leading-relaxed opacity-90">
+                        Ada fasilitas sekolah yang perlu diperbaiki? Laporkan sekarang agar kenyamanan belajar kita tetap terjaga.
+                    </p>
+                    <button class="mt-10 bg-white text-brand-600 px-10 py-4 rounded-2xl font-extrabold hover:scale-105 hover:shadow-xl transition duration-300 flex items-center gap-3 shadow-lg">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4" /></svg>
+                        Buat Pengaduan Baru
+                    </button>
+                </div>
+                <div class="hidden lg:block relative">
+                    <div class="bg-white/10 backdrop-blur-lg p-6 rounded-4xl border border-white/20">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3652/3652191.png" class="w-56 h-56 object-contain drop-shadow-2xl" alt="Ilustrasi">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-16">
+            <div class="bg-white p-7 rounded-4xl shadow-sm border border-brand-100 flex items-center gap-6 hover:shadow-xl hover:shadow-brand-500/5 transition duration-500 group">
+                <div class="bg-blue-50 p-4 rounded-3xl text-blue-500 group-hover:scale-110 transition">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" /></svg>
+                </div>
+                <div>
+                    <p class="text-gray-400 font-bold text-sm uppercase tracking-widest">Laporanku</p>
+                    <h3 class="text-3xl font-extrabold text-brand-900">12</h3>
+                </div>
+            </div>
+            <div class="bg-white p-7 rounded-4xl shadow-sm border border-brand-100 flex items-center gap-6 hover:shadow-xl hover:shadow-brand-500/5 transition duration-500 group">
+                <div class="bg-brand-50 p-4 rounded-3xl text-brand-500 group-hover:scale-110 transition">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                </div>
+                <div>
+                    <p class="text-gray-400 font-bold text-sm uppercase tracking-widest text-nowrap">Dalam Proses</p>
+                    <h3 class="text-3xl font-extrabold text-brand-900">2</h3>
+                </div>
+            </div>
+            <div class="bg-white p-7 rounded-4xl shadow-sm border border-brand-100 flex items-center gap-6 hover:shadow-xl hover:shadow-brand-500/5 transition duration-500 group">
+                <div class="bg-green-50 p-4 rounded-3xl text-green-500 group-hover:scale-110 transition">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                </div>
+                <div>
+                    <p class="text-gray-400 font-bold text-sm uppercase tracking-widest">Selesai</p>
+                    <h3 class="text-3xl font-extrabold text-brand-900">10</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex items-end justify-between mb-8 px-2">
+            <div>
+                <h3 class="text-3xl font-extrabold text-brand-950 tracking-tight leading-none">Riwayat Laporan</h3>
+                <div class="h-1.5 w-16 bg-brand-500 rounded-full mt-3"></div>
+            </div>
+            <a href="#" class="text-brand-500 font-extrabold hover:text-brand-700 transition flex items-center gap-2">
+                Lihat Semua <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+            </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="group bg-white rounded-4xl overflow-hidden border border-brand-100 hover:shadow-2xl hover:shadow-brand-500/10 hover:-translate-y-2 transition duration-500">
+                <div class="relative h-60">
+                    <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Kerusakan">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-950/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                    <span class="absolute top-5 right-5 bg-brand-500 text-white text-[10px] font-black tracking-widest px-4 py-2 rounded-xl shadow-lg uppercase">Proses</span>
+                </div>
+                <div class="p-8">
+                    <div class="flex items-center gap-2 text-brand-400 font-bold text-xs mb-3 uppercase tracking-wider">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                        Ruang Kelas XI PPLG 1
+                    </div>
+                    <h4 class="text-xl font-extrabold text-brand-950 group-hover:text-brand-500 transition">Kursi Kayu Patah</h4>
+                    <p class="text-gray-500 mt-3 text-sm leading-relaxed line-clamp-2 italic">"Kaki kursi bagian belakang patah sehingga tidak bisa diduduki oleh siswa."</p>
+                    <div class="mt-8 pt-6 border-t border-brand-50 flex justify-between items-center">
+                        <span class="text-xs font-bold text-brand-300 uppercase tracking-tighter">3 Maret 2026</span>
+                        <span class="text-brand-500 font-black text-[10px] bg-brand-50 px-3 py-1 rounded-lg">#REP-001</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-4xl overflow-hidden border border-brand-100 hover:shadow-2xl hover:shadow-brand-500/10 hover:-translate-y-2 transition duration-500">
+                <div class="relative h-60">
+                    <img src="https://images.unsplash.com/photo-1595844730298-b960ff98fee0?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Kerusakan">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-950/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                    <span class="absolute top-5 right-5 bg-green-500 text-white text-[10px] font-black tracking-widest px-4 py-2 rounded-xl shadow-lg uppercase">Selesai</span>
+                </div>
+                <div class="p-8">
+                    <div class="flex items-center gap-2 text-brand-400 font-bold text-xs mb-3 uppercase tracking-wider">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                        Lab Komputer 2
+                    </div>
+                    <h4 class="text-xl font-extrabold text-brand-950 group-hover:text-brand-500 transition">AC Bocor & Tidak Dingin</h4>
+                    <p class="text-gray-500 mt-3 text-sm leading-relaxed line-clamp-2 italic">"AC mengeluarkan air dan suhu tetap panas meski sudah diatur ke 16 derajat."</p>
+                    <div class="mt-8 pt-6 border-t border-brand-50 flex justify-between items-center">
+                        <span class="text-xs font-bold text-brand-300 uppercase tracking-tighter">28 Feb 2026</span>
+                        <span class="text-green-600 font-black text-[10px] bg-green-50 px-3 py-1 rounded-lg">VERIFIED</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="mt-20 py-16 bg-white border-t border-brand-100 text-center">
+        <div class="flex items-center justify-center gap-2 mb-4 opacity-50 grayscale">
+            <div class="bg-brand-500 p-1 rounded-lg"><svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" /></svg></div>
+            <span class="font-bold text-brand-900">Educare Report</span>
+        </div>
+        <p class="text-gray-400 text-sm font-medium tracking-tight">© 2026 SMK Wikrama Bogor — Dikembangkan dengan ❤️</p>
+    </footer>
+
+</body>
+</html>
